@@ -83,9 +83,9 @@
     {
       "id": "en.mangadot",
       "name": "MangaDotNet",
-      "version": 21,
-      "iconURL": "icons/en.mangadot-v21.png",
-      "downloadURL": "sources/en.mangadot-v21.aix",
+      "version": 22,
+      "iconURL": "icons/en.mangadot-v22.png",
+      "downloadURL": "sources/en.mangadot-v22.aix",
       "languages": [
         "en",
         "ar",
