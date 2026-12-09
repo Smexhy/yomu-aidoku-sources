@@ -29,7 +29,7 @@ Tap the button on iPhone or iPad and Aidoku adds the list. To add it by hand, op
 
 | Source | Reads | Good for |
 |---|---|---|
-| <img src="assets/icons/comix.png" width="22" align="top"> **Comix** <sub>[comix.to](https://comix.to)</sub> | English | The biggest library here |
+| <img src="assets/icons/comix.png" width="22" align="top"> **Comix** <sub>[comix.li](https://comix.li)</sub> | English | The biggest library here |
 | <img src="assets/icons/kagane.png" width="22" align="top"> **Kagane** <sub>[kagane.moe](https://kagane.moe)</sub> | 60+ languages | Mostly manhwa, with per-upload source badges |
 | <img src="assets/icons/mangaball.png" width="22" align="top"> **Mangaball** <sub>[mangaball.com](https://mangaball.com)</sub> | 50+ languages | Wide language coverage and detailed filters |
 | <img src="assets/icons/mangadot.png" width="22" align="top"> **MangaDotNet** <sub>[mangadot.net](https://mangadot.net)</sub> | Mostly English | One translation group per series |
@@ -60,7 +60,7 @@ Each source below has an **Add to Aidoku** button that installs only that one an
 
 <h3><img src="assets/icons/comix.png" width="24" align="top">&nbsp; Comix</h3>
 
-<sub><a href="https://aidoku.app/add-source-list/?url=https://smexhy.github.io/yomu-aidoku-sources/comix/index.min.json"><b>Add to Aidoku</b></a> &nbsp;·&nbsp; English &nbsp;·&nbsp; <a href="https://comix.to">comix.to</a> &nbsp;·&nbsp; <strong>needs Aidoku 0.8.4+</strong></sub>
+<sub><a href="https://aidoku.app/add-source-list/?url=https://smexhy.github.io/yomu-aidoku-sources/comix/index.min.json"><b>Add to Aidoku</b></a> &nbsp;·&nbsp; English &nbsp;·&nbsp; <a href="https://comix.li">comix.li</a> &nbsp;·&nbsp; <strong>needs Aidoku 0.8.4+</strong></sub>
 
 English manga and webtoons. Home has Most Recent Popular, Latest Updates, Most Followed New Comics and Recently Added, plus Trending Webtoon and Trending Manga ranked by views over three months.
 
@@ -74,6 +74,8 @@ English manga and webtoons. Home has Most Recent Popular, Latest Updates, Most F
 <summary><strong>More about Comix</strong></summary>
 
 <p><strong>Title and chapter data.</strong> Chapter lists, descriptions and publication statuses support Comix's updated responses. Older cached title details are refreshed, and responses that remain encrypted trigger decoder recovery instead of being saved as empty metadata. When Comix rotates its signing key during a site update, Yomu fetches the new signing setup again past any caches, remembers the retired key so it is not reused, and briefly waits out a rollout still in progress. Poster links in the newer site-relative format are resolved too. Comix's compressed binary responses are read too, by running them through the same steps Comix's own reader uses, so a new response format the site itself can read usually needs no source update. A single title or chapter in an unexpected shape is skipped on its own instead of emptying the whole shelf or chapter list. For an unfamiliar authentication error, Yomu checks whether Comix's signing setup changed before attempting the same recovery. Yomu also handles the current move of Comix's signing helpers and common script rearrangements. A different signing protocol can still need a source update.</p>
+
+<p><strong>New domain.</strong> Comix moved from comix.to to comix.li in December 2026, and the source follows it. Links to comix.to and the other official domains still open in Yomu. If Comix moves again, the source says so instead of retrying the old address.</p>
 
 <p><strong>Automatic connection.</strong> Normal requests are preferred. If Cloudflare blocks the API, Yomu switches only after the web view successfully loads it, and checks the signed API again before returning to normal. Covers choose their connection separately for each host, so a blocked cover cannot switch the whole source. <code>Settings &gt; Connection</code> can pin either mode. If its browser session stops responding, Yomu recreates that session and retries once, keeping cookies and saved chapter progress. A repeated failure stops with an error instead of reusing the same failed session on every refresh.</p>
 
@@ -275,17 +277,17 @@ Home has New Releases, Latest Updates and Today's Trends, plus five browse listi
 
 - **Every page loads.** The site loads most pages only as you scroll, and puts a blank stand-in where each page will go. A reader that takes those stand-ins at face value shows black pages or pages that never finish loading. Yomu reads the real image for every page, so a chapter opens complete.
 - **No promo banner.** The site puts its own "Where the best stories live" banner at the start of every chapter. Yomu leaves out that one image and nothing else, so credit and "To be continued" pages stay.
-- **Real covers.** Adult covers that the site hides behind a placeholder show properly.
+- **Real covers.** Adult covers that the site hides behind a placeholder show properly, in listings and on the series page, never the site's own banner.
 - **Filters.** Sort by relevance, latest, A to Z, rating, trending, most views or newest, plus the full genre list with any or all matching, status, adult content, author and artist.
 - **Tappable chips.** Genre and author on a series page open matching titles; other tags search by name.
-- **Series details.** Genres and tags, status, author, artist and upload dates.
+- **Series details.** Description, genres and tags, status, author, artist and upload dates.
 
 <details>
 <summary><strong>More about MangaDistrict</strong></summary>
 
 <p><strong>Alongside the community source.</strong> The Aidoku community list also has a MangaDistrict source. Yomu's uses its own id, so the two never replace each other on update and you can keep both installed. To move a title over, use Aidoku's Migrate; series and chapter links match, so it finds them directly. Older links in the site's previous <code>/title/</code> format still open.</p>
 
-<p><strong>Ready for layout changes.</strong> If the site renames its reader layout, Yomu still finds the chapter's pages from the page itself, and if the chapter list moves off the series page it loads it the way the site's theme does.</p>
+<p><strong>Ready for layout changes.</strong> Series pages are read in both the site's current and previous layout. If the site renames its reader layout, Yomu still finds the chapter's pages from the page itself, and if the chapter list moves off the series page it loads it the way the site's theme does.</p>
 
 </details>
 

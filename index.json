@@ -30,14 +30,14 @@
     {
       "id": "en.comix",
       "name": "Comix",
-      "version": 142,
-      "iconURL": "icons/en.comix-v142.png",
-      "downloadURL": "sources/en.comix-v142.aix",
+      "version": 143,
+      "iconURL": "icons/en.comix-v143.png",
+      "downloadURL": "sources/en.comix-v143.aix",
       "languages": [
         "en"
       ],
       "contentRating": 1,
-      "baseURL": "https://comix.to",
+      "baseURL": "https://comix.li",
       "minAppVersion": "0.8.4"
     },
     {
@@ -70,9 +70,9 @@
     {
       "id": "en.mangadistrictyomu",
       "name": "MangaDistrict",
-      "version": 2,
-      "iconURL": "icons/en.mangadistrictyomu-v2.png",
-      "downloadURL": "sources/en.mangadistrictyomu-v2.aix",
+      "version": 3,
+      "iconURL": "icons/en.mangadistrictyomu-v3.png",
+      "downloadURL": "sources/en.mangadistrictyomu-v3.aix",
       "languages": [
         "en"
       ],
