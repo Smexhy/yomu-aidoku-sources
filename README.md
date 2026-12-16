@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff3b69,100:7c5cff&height=180&section=header&text=%E3%82%88%E3%82%80%20Yomu&fontSize=62&fontColor=ffffff&fontAlignY=36&desc=Manga,%20manhwa%20and%20manhua%20for%20Aidoku&descSize=18&descAlignY=58" alt="Yomu: Manga, manhwa and manhua sources for Aidoku" width="100%">
 
 <img alt="Platform: iOS / iPadOS, Aidoku 0.8.3+" src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-Aidoku%200.8.3%2B-ff3b69?style=for-the-badge">
-<img alt="Sources: 12" src="https://img.shields.io/badge/sources-12-7c5cff?style=for-the-badge">
+<img alt="Sources: 11" src="https://img.shields.io/badge/sources-11-7c5cff?style=for-the-badge">
 
 <img src="assets/spacer.png" width="100%" height="28" alt="">
 
@@ -23,14 +23,13 @@ Tap the button on iPhone or iPad and Aidoku adds the list. To add it by hand, op
 
 ## What this is
 
-[Aidoku](https://aidoku.app) is a free, open-source manga reader for iOS and iPadOS. Yomu is my own source list for it: twelve sources I build and maintain for my own reading, kept public so anyone can use them. It is not the official Aidoku community list and is not trying to replace it. I update them when a site changes or something breaks.
+[Aidoku](https://aidoku.app) is a free, open-source manga reader for iOS and iPadOS. Yomu is my own source list for it: eleven sources I build and maintain for my own reading, kept public so anyone can use them. It is not the official Aidoku community list and is not trying to replace it. I update them when a site changes or something breaks.
 
-## The twelve sources
+## The eleven sources
 
 | Source | Reads | Good for |
 |---|---|---|
 | <img src="assets/icons/comix.png" width="22" align="top"> **Comix** <sub>[comix.li](https://comix.li)</sub> | English | The biggest library here |
-| <img src="assets/icons/kagane.png" width="22" align="top"> **Kagane** <sub>[kagane.moe](https://kagane.moe)</sub> | 60+ languages | Mostly manhwa, with per-upload source badges |
 | <img src="assets/icons/mangaball.png" width="22" align="top"> **Mangaball** <sub>[mangaball.com](https://mangaball.com)</sub> | 50+ languages | Wide language coverage and detailed filters |
 | <img src="assets/icons/mangadot.png" width="22" align="top"> **MangaDotNet** <sub>[mangadot.net](https://mangadot.net)</sub> | Mostly English | One translation group per series |
 | <img src="assets/icons/atsumaru.png" width="22" align="top"> **Atsumaru** <sub>[atsu.moe](https://atsu.moe)</sub> | English | The quickest here to open |
@@ -90,36 +89,6 @@ English manga and webtoons. Home has Most Recent Popular, Latest Updates, Most F
 <p><strong>Chapter sources.</strong> Each chapter shows its real source, with a check on licensed platforms like Tappytoon.</p>
 
 <p><strong>Already reading Comix elsewhere?</strong> Yomu uses the same source id, so compatible saved titles continue using it. <strong>Show One Upload Per Chapter</strong> is on by default; a one-time migration carries supported reading history to the deduplicated chapter ids. Turn the setting off to see every upload. If you installed a higher-numbered local test build, Aidoku will not automatically downgrade it to the public package: reinstall the Comix source from Yomu to return to public updates.</p>
-
-</details>
-
-<h3><img src="assets/icons/kagane.png" width="24" align="top">&nbsp; Kagane</h3>
-
-<sub><a href="https://aidoku.app/add-source-list/?url=https://smexhy.github.io/yomu-aidoku-sources/kagane/index.min.json"><b>Add to Aidoku</b></a> &nbsp;·&nbsp; 60+ languages &nbsp;·&nbsp; <a href="https://kagane.moe">kagane.moe</a></sub>
-
-Manhwa, manga and manhua, mostly manhwa. Home has Popular, Recently Added and Recently Updated.
-
-- **Filters.** Genres, tags, demographic, type, status, content rating, original language, source type, release year, author and sort. Genres and tags include or exclude, with AND or OR matching.
-- **Content hiding.** Formats, genres, curated tag categories, or any tag by name under Custom Hidden Tags.
-- **Upload sources.** Every chapter shows where it came from, like Tapas or Omega Scans, with a check on official ones. Show all uploads, official only, or scanlations only.
-- **Spoiler tags.** Genres and tags Kagane marks as spoilers stay hidden unless you ask for them.
-- **Over sixty languages.** Korean, Japanese, Chinese, French, German, Spanish and more.
-- **Mirror fallback.** Remembers a working address and tries another mirror if it stops responding.
-
-<details>
-<summary><strong>More about Kagane</strong></summary>
-
-<p><strong>Content rating.</strong> Safe, Suggestive, Erotica and Pornographic, applied across home, listings and search.</p>
-
-<p><strong>Popular time span.</strong> Today, this week, this month or all time.</p>
-
-<p><strong>Blocked requests.</strong> As with Comix, if Cloudflare refuses Aidoku's normal requests, Yomu routes through a web view and switches back on its own. <code>Settings &gt; Connection</code> can pin either mode.</p>
-
-<p><strong>Getting into the reader.</strong> Kagane needs a short-lived token before it serves chapters. Yomu does that once and reuses it for about five minutes, so only the first chapter of a session waits.</p>
-
-<p><strong>If a chapter goes black or the app closes partway through:</strong> a few series use very large page images and the reader can run out of memory. Turn on <strong>Downsample Images</strong> in Aidoku's reader settings. That is an Aidoku setting, not something a source controls.</p>
-
-<p><strong>Downloaded chapters.</strong> An older Aidoku bug dropped some downloaded pages, fixed in <strong>0.8.4</strong>. Reading online was never affected. (<a href="https://github.com/Aidoku/Aidoku/issues/1008">Aidoku#1008</a>)</p>
 
 </details>
 
