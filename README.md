@@ -198,7 +198,7 @@ Manga, manhwa and manhua. Home opens with a Top Trending slider, then Trending, 
 
 <p><strong>Quick to open.</strong> A title's details and the first page of its chapter list come back together, and requests that time out are retried once as a group instead of one after another.</p>
 
-<p><strong>When the site changes its request signing.</strong> MangaFire signs every request. Yomu signs them itself, and if the site changes its scheme it falls back to the site's own signer, so a change usually does not need a source update.</p>
+<p><strong>When the site changes its request signing.</strong> MangaFire signs every request and encrypts what it sends back. Yomu has the site's own code do both, found afresh in the site's scripts each session, so a new signing key does not need a source update.</p>
 
 </details>
 
