@@ -217,9 +217,9 @@
     {
       "id": "multi.mangafireyomu",
       "name": "MangaFire",
-      "version": 2,
-      "iconURL": "icons/multi.mangafireyomu-v2.png",
-      "downloadURL": "sources/multi.mangafireyomu-v2.aix",
+      "version": 3,
+      "iconURL": "icons/multi.mangafireyomu-v3.png",
+      "downloadURL": "sources/multi.mangafireyomu-v3.aix",
       "languages": [
         "en",
         "es",
